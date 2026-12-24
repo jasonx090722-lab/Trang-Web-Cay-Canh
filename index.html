@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
 
   <!-- SEO & Social Meta Tags -->
-  <title>EcoGreen Flora | Cây Cảnh Phong Thủy & Lọc Không Khí - Trải Nghiệm 3D / AR Thực Tế</title>
-  <meta name="description" content="Phủ Xanh Không Gian Sống - Mang Thiên Nhiên & Tài Lộc Vào Nhà Bạn. Phong cách Glassmorphism hiện đại kết hợp mô hình 3D/AR ướm thử cây vào phòng trước khi mua." />
-  <meta name="keywords" content="cây cảnh, cây phong thủy, cây lọc không khí, cây để bàn, glassmorphism botanical, xem cây 3D AR, EcoGreen Flora" />
-  <meta name="author" content="EcoGreen Flora" />
-  <meta property="og:title" content="EcoGreen Flora - Cây Cảnh & Trải Nghiệm 3D / AR Không Gian Sống" />
-  <meta property="og:description" content="Khám phá bộ sưu tập cây cảnh phong thủy và lọc khí với giao diện kính mờ Glassmorphism sang trọng và mô hình 3D/AR chân thực." />
+  <title>UM TÙM | Cây Cảnh Phong Thủy & Lọc Không Khí - Trải Nghiệm 3D / AR Thực Tế</title>
+  <meta name="description" content="UM TÙM - Phủ Xanh Không Gian Sống, Mang Thiên Nhiên & Tài Lộc Vào Nhà Bạn. Phong cách Glassmorphism hiện đại kết hợp mô hình 3D/AR ướm thử cây vào phòng trước khi mua." />
+  <meta name="keywords" content="UM TÙM, cây cảnh, cây phong thủy, cây lọc không khí, cây để bàn, glassmorphism botanical, xem cây 3D AR" />
+  <meta name="author" content="UM TÙM" />
+  <meta property="og:title" content="UM TÙM - Cây Cảnh & Trải Nghiệm 3D / AR Không Gian Sống" />
+  <meta property="og:description" content="Khám phá bộ sưu tập cây cảnh phong thủy và lọc khí UM TÙM với giao diện kính mờ Glassmorphism sang trọng và mô hình 3D/AR chân thực." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1200&q=80" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -24,10 +24,10 @@
     gtag('config', 'G-XXXXXXXXXX');
   </script>
 
-  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display (100% tiếng Việt chuẩn dấu) -->
+  <!-- Google Fonts: Azeret Mono, Plus Jakarta Sans & Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS Play CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -48,6 +48,7 @@
             sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
             serif: ['"Playfair Display"', 'Georgia', 'serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
+            azeret: ['"Azeret Mono"', 'monospace'],
           }
         }
       }
@@ -90,7 +91,11 @@
       --text-hero-main: #FFFFFF;
       --text-card-title: #FFFFFF;
       --text-body: #E5E7EB;
-      --text-muted: #D1D5DB;
+      --bg-surface: #FFFFFF;
+      --bg-surface-alt: #F3F7F4;
+      --text-main: #183027;
+      --text-muted: #4B6358;
+      --border-card: rgba(24, 96, 73, 0.18);
 
       --model-bg: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.15) 0%, rgba(15, 64, 48, 0.45) 100%);
     }
@@ -116,7 +121,11 @@
       --text-hero-main: #FFFFFF;
       --text-card-title: #FFFFFF;
       --text-body: #D1D5DB;
-      --text-muted: #9CA3AF;
+      --bg-surface: #13251E;
+      --bg-surface-alt: #1A3128;
+      --text-main: #F3F4F6;
+      --text-muted: #A4B5AD;
+      --border-card: rgba(255, 255, 255, 0.15);
 
       --model-bg: radial-gradient(circle at 50% 50%, rgba(20, 50, 38, 0.6) 0%, rgba(5, 15, 12, 0.9) 100%);
     }
@@ -322,6 +331,230 @@
     #mobileBackdrop {
       transition: opacity 0.3s ease;
     }
+
+    /* ========================================================================= */
+    /* 5. THEME UTILITIES & PLANT COMPARE FEATURE (SÁNG / TỐI + MOBILE SCROLL)   */
+    /* ========================================================================= */
+    .theme-bg-surface {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+    }
+    .theme-bg-surface-alt {
+      background-color: var(--bg-surface-alt);
+    }
+    .theme-text-main {
+      color: var(--text-main);
+    }
+    .theme-text-muted {
+      color: var(--text-muted);
+    }
+    .theme-border {
+      border-color: var(--border-card);
+    }
+
+    /* Khoảng trống đáy trang khi Compare Bar hiển thị để không che footer */
+    body.compare-bar-open {
+      padding-bottom: 108px;
+    }
+    @media (min-width: 768px) {
+      body.compare-bar-open {
+        padding-bottom: 84px;
+      }
+    }
+
+    /* Checkbox So sánh trên thẻ cây */
+    .compare-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: rgba(0, 0, 0, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .compare-toggle:hover {
+      background: rgba(24, 96, 73, 0.85);
+      border-color: rgba(74, 222, 128, 0.7);
+    }
+    .compare-toggle.is-selected {
+      background: #4A943E;
+      border-color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(74, 148, 62, 0.45);
+    }
+    .compare-toggle input[type="checkbox"] {
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      accent-color: #FFFFFF;
+      cursor: pointer;
+    }
+    .plant-card.is-compare-selected {
+      border-color: #4A943E;
+      box-shadow: 0 0 0 2px rgba(74, 148, 62, 0.55), var(--glass-card-shadow);
+    }
+
+    /* Thanh nổi Compare Bar */
+    #compareBar {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      border-top: 1px solid var(--border-card);
+      box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.22);
+      transform: translateY(115%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.22s ease;
+    }
+    #compareBar.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .compare-chip {
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-card);
+      color: var(--text-main);
+    }
+    .compare-btn-clear {
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-card);
+      color: var(--text-muted);
+    }
+    .compare-btn-clear:hover {
+      color: var(--text-main);
+      border-color: #4A943E;
+    }
+
+    /* Toast thông báo nhỏ gọn khi chọn quá 3 cây / thiếu cây */
+    #compareToast {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      border: 1px solid var(--earthy-orange);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    #compareToast.is-visible {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    /* Modal bảng So sánh — ghi đè CSS toàn cục để chữ tiếng Việt không bị bẻ gãy */
+    .compare-table-wrapper {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border-card);
+      border-radius: 14px;
+      background-color: var(--bg-surface);
+    }
+    .compare-table-wrapper,
+    .compare-table-wrapper *,
+    .compare-table-wrapper *::before,
+    .compare-table-wrapper *::after {
+      max-width: none;
+      word-break: normal;
+      overflow-wrap: normal;
+    }
+    .compare-table {
+      width: max-content;
+      min-width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      table-layout: auto;
+    }
+    .compare-table th,
+    .compare-table td {
+      border-bottom: 1px solid var(--border-card);
+      border-right: 1px solid var(--border-card);
+      padding: 12px 14px;
+      vertical-align: top;
+      text-align: left;
+      color: var(--text-main);
+      background-color: var(--bg-surface);
+    }
+    .compare-table th:last-child,
+    .compare-table td:last-child {
+      border-right: none;
+    }
+    .compare-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .compare-table tbody tr:nth-child(even) td {
+      background-color: var(--bg-surface-alt);
+    }
+    .compare-table .compare-col-label {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      width: 132px;
+      min-width: 132px;
+      background-color: var(--bg-surface-alt);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 12px;
+      line-height: 1.4;
+      box-shadow: 2px 0 6px -2px rgba(0, 0, 0, 0.1);
+    }
+    .compare-table tbody tr:nth-child(even) td.compare-col-label {
+      background-color: var(--bg-surface-alt);
+    }
+    .compare-table .compare-col-plant {
+      min-width: 190px;
+      width: 210px;
+    }
+    @media (min-width: 768px) {
+      .compare-table .compare-col-label {
+        width: 180px;
+        min-width: 180px;
+        font-size: 13px;
+      }
+      .compare-table .compare-col-plant {
+        min-width: 220px;
+        width: auto;
+      }
+    }
+    .compare-table th.is-best-plant,
+    .compare-table td.is-best-plant {
+      background-color: rgba(74, 148, 62, 0.12) !important;
+    }
+    .compare-best-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      background-color: rgba(74, 148, 62, 0.18);
+      border: 1px solid #4A943E;
+      color: #4A943E;
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    body.dark-theme .compare-best-badge {
+      background-color: rgba(74, 148, 62, 0.28);
+      color: #7EE06E;
+    }
+    .compare-table-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+    .compare-table-wrapper::-webkit-scrollbar-track {
+      background: var(--bg-surface-alt);
+    }
+    .compare-table-wrapper::-webkit-scrollbar-thumb {
+      background: #4A943E;
+      border-radius: 9999px;
+    }
   </style>
 </head>
 
@@ -365,11 +598,11 @@
               </svg>
             </div>
             <div class="flex flex-col text-left">
-              <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-white font-serif whitespace-nowrap leading-tight drop-shadow-sm">
-                EcoGreen <span class="text-[#4ADE80] font-sans font-semibold">Flora</span>
+              <span class="text-xl sm:text-2xl font-black tracking-tight text-white whitespace-nowrap leading-tight drop-shadow-sm font-azeret" style="font-family: 'Azeret Mono', monospace;">
+                UM TÙM
               </span>
               <span class="hidden sm:inline-block text-[10px] tracking-widest text-emerald-200/90 uppercase font-medium">
-                Modern Glassmorphism & WebXR
+                CÂY CẢNH & KHÔNG GIAN XANH
               </span>
             </div>
           </a>
@@ -445,7 +678,7 @@
               <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A9.49 9.49 0 0 0 8 20c7 0 13-7 13-16 0-.6-.4-1-1-1-.3 0-.6.1-.8.3L17 8m-4.5 5.5c-1.5.5-3 1.5-4.5 3 1.5-2 2.5-3.5 3-4.5l1.5 1.5Z"/>
             </svg>
           </div>
-          <span class="font-serif font-bold text-lg">EcoGreen Flora</span>
+          <span class="font-azeret font-black text-lg" style="font-family: 'Azeret Mono', monospace;">UM TÙM</span>
         </div>
         <button id="closeDrawerBtn" aria-label="Đóng menu" class="p-2 rounded-xl text-white/80 hover:text-white bg-white/10 hover:bg-white/20 border border-white/15">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -503,99 +736,79 @@
   <!-- ========================================================================= -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 lg:py-14 space-y-12 sm:space-y-16">
     
-    <!-- Hero Glass Master Card -->
-    <section id="hero" class="glass-panel p-6 sm:p-10 lg:p-14 relative overflow-hidden">
+    <!-- Hero Glass Master Card (Optimized & Clean Viewport Fit) -->
+    <section id="hero" class="glass-panel p-6 sm:p-8 lg:p-10 relative overflow-hidden">
       
       <!-- Ambient light streak inside glass -->
       <div class="absolute -top-32 -right-32 w-96 h-96 bg-gradient-to-br from-emerald-400/20 to-transparent rounded-full blur-3xl pointer-events-none"></div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center relative z-10">
         
         <!-- Left: Copy & Value Proposition -->
-        <div class="lg:col-span-7 space-y-5 sm:space-y-7 text-left">
+        <div class="lg:col-span-7 space-y-4 sm:space-y-5 text-left">
           
           <!-- Category / Badge Pill -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-semibold tracking-wide uppercase text-white shadow-sm">
-            <span class="w-2.5 h-2.5 rounded-full bg-[#4ADE80] animate-pulse"></span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-semibold tracking-wide uppercase text-white shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-[#4ADE80] animate-pulse"></span>
             <span>Biophilic Living Space · Phủ Xanh Tự Nhiên</span>
           </div>
 
           <!-- Hero Headline -->
-          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-serif leading-[1.18] tracking-tight text-white drop-shadow-md">
-            Mang <span class="text-[#4ADE80] underline decoration-[#D98327]/80 decoration-wavy underline-offset-8">Bình Yên</span> & <span class="text-[#D98327]">Tài Lộc</span> Vào Không Gian Sống
+          <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif leading-[1.2] tracking-tight text-white drop-shadow-md">
+            Mang <span class="text-[#4ADE80] underline decoration-[#D98327]/80 decoration-wavy underline-offset-4">Bình Yên</span> & <span class="text-[#D98327]">Tài Lộc</span> Vào Không Gian Sống
           </h1>
 
-          <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal drop-shadow-sm max-w-2xl">
+          <p class="text-sm sm:text-base text-white/90 leading-relaxed font-normal drop-shadow-sm max-w-2xl">
             Tận hưởng bộ sưu tập cây cảnh tuyển chọn lọc không khí và chuẩn phong thủy. Trải nghiệm xem mô hình <strong>3D / AR thực tế</strong> ướm thử vào góc phòng làm việc trước khi đặt mua.
           </p>
 
           <!-- Action Buttons (Glass & Terracotta CTA) -->
-          <div class="pt-2 flex flex-col sm:flex-row gap-3 sm:gap-4 items-stretch sm:items-center">
+          <div class="pt-1 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
             <a 
               href="#collection" 
-              class="inline-flex items-center justify-center px-7 py-4 rounded-2xl text-sm sm:text-base font-bold text-white bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] hover:to-[#D98327] shadow-xl shadow-orange-950/40 border border-white/30 active:scale-95 transition-all text-center"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-2xl text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] hover:to-[#D98327] shadow-xl shadow-orange-950/40 border border-white/30 active:scale-95 transition-all text-center"
             >
               <span>Khám phá bộ sưu tập</span>
-              <svg class="w-5 h-5 ml-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-4 h-4 ml-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
               </svg>
             </a>
 
             <a 
               href="#ar-experience" 
-              class="inline-flex items-center justify-center px-7 py-4 rounded-2xl text-sm sm:text-base font-semibold text-white bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md shadow-lg active:scale-95 transition-all text-center"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-2xl text-xs sm:text-sm font-semibold text-white bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md shadow-lg active:scale-95 transition-all text-center"
             >
-              <svg class="w-5 h-5 mr-2 text-[#4ADE80] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-4 h-4 mr-2 text-[#4ADE80] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l2-1v-2.5M18 18l-2-1v-2.5"/>
               </svg>
               <span>Ướm thử 3D / AR</span>
             </a>
           </div>
 
-          <!-- Trust Badges Strip (Glass Tile Matrix) -->
-          <div class="pt-6 border-t border-white/20 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-            <div class="p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15">
-              <span class="block text-xl sm:text-2xl font-bold text-[#4ADE80] font-mono">15.000+</span>
-              <span class="text-white/80">Cây trao gửi</span>
-            </div>
-            <div class="p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15">
-              <span class="block text-xl sm:text-2xl font-bold text-white font-mono">99.4%</span>
-              <span class="text-white/80">Hài lòng</span>
-            </div>
-            <div class="p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15">
-              <span class="block text-xl sm:text-2xl font-bold text-[#D98327] font-mono">1 đổi 1</span>
-              <span class="text-white/80">Bảo hành 30 ngày</span>
-            </div>
-            <div class="p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15">
-              <span class="block text-xl sm:text-2xl font-bold text-[#4ADE80] font-mono">100%</span>
-              <span class="text-white/80">Gốm nung mộc</span>
-            </div>
-          </div>
-
         </div>
 
-        <!-- Right: Glass Showcase Circle Window (Inspired by Web_UXUI_2 & Web_UXUI) -->
+        <!-- Right: Glass Showcase Window (Responsive & Compact) -->
         <div class="lg:col-span-5 relative flex justify-center">
-          <div class="relative w-full max-w-md aspect-square rounded-[36px] overflow-hidden p-3 bg-white/15 backdrop-blur-xl border border-white/35 shadow-2xl group">
+          <div class="relative w-full max-w-xs sm:max-w-sm aspect-[4/3] sm:aspect-square rounded-[28px] overflow-hidden p-2.5 bg-white/15 backdrop-blur-xl border border-white/35 shadow-2xl group">
             
             <!-- Interior Plant Image Frame -->
-            <div class="w-full h-full rounded-[28px] overflow-hidden relative">
+            <div class="w-full h-full rounded-[20px] overflow-hidden relative">
               <img 
                 src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=1000&q=85" 
-                alt="Không gian sống ngập tràn cây xanh EcoGreen Flora" 
+                alt="Không gian sống ngập tràn cây xanh UM TÙM" 
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="eager"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
 
               <!-- Floating Glass Badge on Image -->
-              <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-black/40 backdrop-blur-md border border-white/25 flex items-center justify-between text-white">
+              <div class="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-black/45 backdrop-blur-md border border-white/25 flex items-center justify-between text-white">
                 <div>
-                  <span class="text-xs uppercase tracking-wider text-[#4ADE80] font-bold block">Bán chạy nhất</span>
-                  <span class="text-sm font-bold font-serif">Monstera Deliciosa (Trầu Bà Nam Mỹ)</span>
+                  <span class="text-[10px] uppercase tracking-wider text-[#4ADE80] font-bold block">Bán chạy nhất</span>
+                  <span class="text-xs sm:text-sm font-bold font-serif">Monstera Deliciosa (Trầu Bà Nam Mỹ)</span>
                 </div>
-                <a href="#ar-experience" class="w-8 h-8 rounded-full bg-[#D98327] flex items-center justify-center text-white shadow-md hover:scale-110 transition-transform">
-                  <span class="text-xs">360°</span>
+                <a href="#ar-experience" class="w-7 h-7 rounded-full bg-[#D98327] flex items-center justify-center text-white shadow-md hover:scale-110 transition-transform">
+                  <span class="text-[10px] font-bold">360°</span>
                 </a>
               </div>
             </div>
@@ -606,13 +819,16 @@
       </div>
     </section>
 
+      </div>
+    </section>
+
 
     <!-- ========================================================================= -->
     <!-- 3. SECTION 2: GIÁ TRỊ CỐT LÕI (4 PILLARS IN FROSTED GLASS CARDS)          -->
     <!-- ========================================================================= -->
     <section id="values" class="space-y-6">
       <div class="text-center max-w-2xl mx-auto space-y-2">
-        <span class="text-xs uppercase tracking-widest text-[#4ADE80] font-bold px-3 py-1 rounded-full bg-white/10 border border-white/20 inline-block">Vì sao chọn EcoGreen</span>
+        <span class="text-xs uppercase tracking-widest text-[#4ADE80] font-bold px-3 py-1 rounded-full bg-white/10 border border-white/20 inline-block">Vì sao chọn UM TÙM</span>
         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-white drop-shadow">Giá Trị Vượt Trội Cho Không Gian Của Bạn</h2>
         <p class="text-sm sm:text-base text-white/80">Chúng tôi không chỉ bán cây cảnh, chúng tôi mang tới giải pháp kiến tạo sinh khí và cân bằng cuộc sống.</p>
       </div>
@@ -719,319 +935,8 @@
         </div>
       </div>
 
-      <!-- Plant Cards Grid -->
-      <div id="plantGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        
-        <!-- Card 1: Cây Kim Tiền -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="office fengshui desk">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="/images/plant-kim-tien.jpg" 
-              onerror="this.src='https://images.unsplash.com/photo-1632490899896-1358294a5692?auto=format&fit=crop&w=800&q=80'"
-              alt="Cây Kim Tiền Zamioculcas" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Phong Thủy May Mắn
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 4.9 (128)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Zamioculcas Zamiifolia</span>
-                <span class="text-xs text-white/70">Cao: 35-45cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Cây Kim Tiền (Phát Tài)</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">Lá xanh mướt dầy bóng mọc hướng lên đón vượng khí. Dễ chăm sóc, sống tốt trong phòng máy lạnh thiếu sáng.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">1 lần/tuần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Bóng râm/Vừa</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Kim, Thủy, Hỏa</strong></div>
-              <div>Vị trí: <strong class="text-white">Bàn làm việc</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">350.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">285.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Cây Kim Tiền')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Cây Kim Tiền (Phát Tài)', '285.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2: Cây Lưỡi Hổ -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="office air desk">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="/images/plant-luoi-ho.jpg" 
-              onerror="this.src='https://images.unsplash.com/photo-1593482892290-f54927ae1bf6?auto=format&fit=crop&w=800&q=80'"
-              alt="Cây Lưỡi Hổ Sansevieria" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Top 1 Lọc Không Khí
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 5.0 (215)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Sansevieria Trifasciata</span>
-                <span class="text-xs text-white/70">Cao: 30-40cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Cây Lưỡi Hổ Thái Viền Vàng</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">Nhả oxy tinh khiết vào ban đêm, hấp thụ độc tố Formaldehyde và bức xạ điện từ máy tính cực kỳ hiệu quả.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">10 ngày/lần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Mọi cấp độ sáng</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Kim, Thổ</strong></div>
-              <div>Vị trí: <strong class="text-white">Bàn máy tính</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">260.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">195.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Cây Lưỡi Hổ')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Cây Lưỡi Hổ Thái Viền Vàng', '195.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3: Cây Bàng Singapore -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="office air">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="/images/plant-bang-singapore.jpg" 
-              onerror="this.src='https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=800&q=80'"
-              alt="Cây Bàng Singapore Ficus Lyrata" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Sang Trọng Nội Thất
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 4.8 (89)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Ficus Lyrata</span>
-                <span class="text-xs text-white/70">Cao: 55-70cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Cây Bàng Singapore Mini</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">Lá to bản xanh bóng dáng vĩ cầm kiêu hãnh. Tượng trưng cho sự chính trực, phát triển vững vàng và tài lộc.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">2 lần/tuần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Sáng tán xạ</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Mộc, Hỏa</strong></div>
-              <div>Vị trí: <strong class="text-white">Góc phòng/Kệ sách</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">420.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">340.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Cây Bàng Singapore')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Cây Bàng Singapore Mini', '340.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 4: Cây Trầu Bà Đế Vương -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="fengshui office desk">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=800&q=80" 
-              alt="Cây Trầu Bà Đế Vương Đỏ" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Quyền Lực & Vận May
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 4.9 (104)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Philodendron Imperial</span>
-                <span class="text-xs text-white/70">Cao: 25-35cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Trầu Bà Đế Vương Đỏ</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">Sắc lá đỏ tía sang trọng thể hiện uy quyền lãnh đạo, trừ tà khí và khơi thông con đường thăng tiến sự nghiệp.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">1-2 lần/tuần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Bóng râm/Đèn điện</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Hỏa, Thổ</strong></div>
-              <div>Vị trí: <strong class="text-white">Bàn sếp/Quầy lễ tân</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">320.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">250.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Trầu Bà Đế Vương')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Trầu Bà Đế Vương Đỏ', '250.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 5: Cây Kim Ngân -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="fengshui desk office">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="https://images.unsplash.com/photo-1598880940371-c756e015fea1?auto=format&fit=crop&w=800&q=80" 
-              alt="Cây Kim Ngân 3 Thân Xoắn" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Chiêu Tài Hút Lộc
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 5.0 (176)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Pachira Aquatica</span>
-                <span class="text-xs text-white/70">Cao: 30-40cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Cây Kim Ngân Thân Bính</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">5 thùy lá đại diện cho ngũ hành Kim - Mộc - Thủy - Hỏa - Thổ hài hòa, giữ gìn tài sản và mang lại bình an gia đạo.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">1 lần/tuần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Ánh sáng dịu</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Tất cả các mệnh</strong></div>
-              <div>Vị trí: <strong class="text-white">Bàn thu ngân/Làm việc</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">290.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">220.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Cây Kim Ngân')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Cây Kim Ngân Thân Bính', '220.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 6: Cây Lan Ý -->
-        <div class="plant-card glass-card overflow-hidden flex flex-col justify-between" data-cat="air desk office">
-          <div class="relative aspect-[4/3] overflow-hidden p-3">
-            <img 
-              src="https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=800&q=80" 
-              alt="Cây Lan Ý Peace Lily" 
-              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
-              Hút Bức Xạ & Tỏa Hoa
-            </div>
-            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
-              ★ 4.9 (142)
-            </div>
-          </div>
-          <div class="p-5 sm:p-6 space-y-4">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">Spathiphyllum Wallisii</span>
-                <span class="text-xs text-white/70">Cao: 35-45cm</span>
-              </div>
-              <h3 class="text-xl font-bold font-serif text-white mt-1">Cây Lan Ý (Huệ Hòa Bình)</h3>
-              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">Hoa buồm trắng thanh tao, lọc sóng từ tính phát ra từ wifi và điện thoại. Biểu tượng của sự thanh khiết và hòa khí gia đình.</p>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
-              <div>Tưới nước: <strong class="text-white">2 lần/tuần</strong></div>
-              <div>Ánh sáng: <strong class="text-white">Chịu râm cực tốt</strong></div>
-              <div>Hợp mệnh: <strong class="text-[#4ADE80]">Kim, Thủy</strong></div>
-              <div>Vị trí: <strong class="text-white">Cạnh máy tính/Bàn trà</strong></div>
-            </div>
-
-            <div class="flex items-center justify-between pt-2">
-              <div>
-                <span class="text-xs text-white/60 line-through">280.000đ</span>
-                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">210.000đ</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <button onclick="previewIn3D('Cây Lan Ý')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
-                  <span class="text-xs font-bold">360°</span>
-                </button>
-                <button onclick="selectPlantToOrder('Cây Lan Ý (Huệ Hòa Bình)', '210.000đ')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
-                  Chọn Cây
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
+      <!-- Plant Cards Grid (được render động từ PLANTS_DATA) -->
+      <div id="plantGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
 
@@ -1084,7 +989,7 @@
             id="mainPlantViewer"
             src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/PottedPlant/glTF-Binary/PottedPlant.glb"
             ios-src=""
-            alt="Mô hình 3D cây cảnh trong chậu gốm EcoGreen Flora"
+            alt="Mô hình 3D cây cảnh trong chậu gốm UM TÙM"
             ar
             ar-modes="webxr scene-viewer quick-look"
             camera-controls
@@ -1267,7 +1172,7 @@
       
       <div class="text-center max-w-2xl mx-auto space-y-2">
         <span class="text-xs uppercase tracking-widest text-[#4ADE80] font-bold px-3 py-1 rounded-full bg-white/10 border border-white/20 inline-block">Cảm Nhận Thực Tế</span>
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-white drop-shadow">Khách Hàng Nói Gì Về EcoGreen</h2>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-white drop-shadow">Khách Hàng Nói Gì Về UM TÙM</h2>
         <p class="text-sm sm:text-base text-white/80">Hơn 15.000+ chậu cây đã được chuyển giao thành công đến các văn phòng và căn hộ trên toàn quốc.</p>
       </div>
 
@@ -1483,7 +1388,7 @@
                 <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A9.49 9.49 0 0 0 8 20c7 0 13-7 13-16 0-.6-.4-1-1-1-.3 0-.6.1-.8.3L17 8m-4.5 5.5c-1.5.5-3 1.5-4.5 3 1.5-2 2.5-3.5 3-4.5l1.5 1.5Z"/>
               </svg>
             </div>
-            <span class="font-serif font-bold text-xl text-white">EcoGreen Flora</span>
+            <span class="font-azeret font-black text-xl text-white" style="font-family: 'Azeret Mono', monospace;">UM TÙM</span>
           </div>
           <p class="text-xs sm:text-sm text-white/75 leading-relaxed">
             Phủ Xanh Không Gian Sống - Mang Thiên Nhiên & Tài Lộc Vào Nhà Bạn. Trải nghiệm xem mô hình 3D/AR chân thực trước khi mua.
@@ -1526,7 +1431,7 @@
             <a href="tel:19006868" class="text-xl font-bold text-[#4ADE80] font-mono tracking-wider block hover:underline">1900 6868</a>
           </div>
           <p class="text-[11px] text-white/75">
-            Email: <strong class="text-white font-mono">support@ecogreenflora.vn</strong>
+            Email: <strong class="text-white font-mono">support@umtum.vn</strong>
           </p>
         </div>
 
@@ -1534,7 +1439,7 @@
 
       <div class="pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/60">
         <div>
-          © 2026 EcoGreen Flora Inc. Tất cả quyền được bảo lưu. Thiết kế Modern Glassmorphism & WebXR.
+          © 2026 Cửa Hàng Cây Cảnh UM TÙM. Tất cả quyền được bảo lưu. Thiết kế Modern Glassmorphism & WebXR.
         </div>
         <div class="flex items-center gap-4">
           <a href="#hero" class="hover:text-white transition-colors">Về đầu trang ↑</a>
@@ -1572,7 +1477,7 @@
       <div class="space-y-2">
         <h3 class="text-2xl font-bold font-serif text-white">Đăng Ký Thành Công!</h3>
         <p class="text-sm text-white/85">
-          Cảm ơn bạn đã lựa chọn <strong>EcoGreen Flora</strong>. Chuyên viên chăm sóc cây xanh sẽ gọi điện xác nhận trong vòng <strong>15 phút</strong>.
+          Cảm ơn bạn đã lựa chọn <strong>UM TÙM</strong>. Chuyên viên chăm sóc cây xanh sẽ gọi điện xác nhận trong vòng <strong>15 phút</strong>.
         </p>
       </div>
 
@@ -1593,9 +1498,683 @@
 
 
   <!-- ========================================================================= -->
+  <!-- 10B. THANH NỔI SO SÁNH (COMPARE BAR), TOAST & MODAL ĐỐI CHIẾU 2–3 CÂY     -->
+  <!-- ========================================================================= -->
+  <div
+    id="compareToast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-24 left-1/2 z-50 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap max-w-[92vw] text-center"
+  ></div>
+
+  <div
+    id="compareBar"
+    class="fixed inset-x-0 bottom-0 z-40 theme-bg-surface theme-border"
+    aria-label="Thanh so sánh cây cảnh"
+  >
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2.5 min-w-0 flex-wrap">
+        <span id="compareBarCount" class="text-xs sm:text-sm font-bold theme-text-main whitespace-nowrap">
+          So sánh (0/3)
+        </span>
+        <div id="compareBarChips" class="flex items-center gap-1.5 flex-wrap"></div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0 justify-end">
+        <button
+          type="button"
+          onclick="clearCompareSelection()"
+          class="compare-btn-clear px-3 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
+        >
+          Xóa chọn
+        </button>
+        <button
+          id="openCompareModalBtn"
+          type="button"
+          onclick="openCompareModal()"
+          class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#D98327] hover:bg-[#b86d1f] shadow-md active:scale-95 transition-all whitespace-nowrap cursor-pointer"
+        >
+          Xem bảng đối chiếu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Bảng So Sánh 2–3 Cây -->
+  <div
+    id="compareModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/70 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="compareModalTitle"
+  >
+    <div class="theme-bg-surface theme-border border rounded-2xl shadow-2xl w-full max-w-5xl max-h-[90vh] flex flex-col overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-3 px-4 sm:px-6 py-4 border-b theme-border shrink-0">
+        <div>
+          <h3 id="compareModalTitle" class="text-lg sm:text-xl font-bold font-serif theme-text-main">
+            So Sánh Cây Cảnh Song Song
+          </h3>
+          <p class="text-xs theme-text-muted mt-0.5">
+            Cột nổi bật xanh (<strong style="color: #4A943E;">#4A943E</strong>) là cây ít cần tưới nhất hoặc dễ chăm nhất trong nhóm đã chọn.
+          </p>
+        </div>
+        <button
+          type="button"
+          onclick="closeCompareModal()"
+          aria-label="Đóng bảng so sánh"
+          class="p-2 rounded-xl theme-bg-surface-alt theme-border border theme-text-main hover:border-[#4A943E] transition-colors shrink-0 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-3">
+        <p class="text-[11px] theme-text-muted md:hidden">
+          ← Vuốt ngang bảng để xem đầy đủ các cột cây →
+        </p>
+        <div id="compareTableContainer" class="compare-table-wrapper"></div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 py-3.5 border-t theme-border theme-bg-surface-alt shrink-0">
+        <span class="text-xs theme-text-muted">
+          Giá combo đã bao gồm: cây + chậu gốm nung + đất trộn sẵn + đĩa lót.
+        </span>
+        <button
+          type="button"
+          onclick="closeCompareModal()"
+          class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold theme-bg-surface theme-border border theme-text-main hover:border-[#4A943E] transition-colors cursor-pointer"
+        >
+          Đóng bảng
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================================= -->
   <!-- 11. JAVASCRIPT XỬ LÝ TƯƠNG TÁC (TÍNH NĂNG ĐẦY ĐỦ 100%)                     -->
   <!-- ========================================================================= -->
   <script>
+    // --- 0. DỮ LIỆU SẢN PHẨM TẬP TRUNG (PLANTS_DATA) ---
+    const DEFAULT_PLANT_MODEL = 'https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/PottedPlant/glTF-Binary/PottedPlant.glb';
+
+    const PLANTS_DATA = [
+      {
+        id: 'kim-tien',
+        name: 'Cây Kim Tiền (Phát Tài)',
+        shortName: 'Kim Tiền',
+        scientificName: 'Zamioculcas Zamiifolia',
+        badge: 'Phong Thủy May Mắn',
+        rating: '4.9',
+        reviewCount: 128,
+        height: 'Cao: 35-45cm',
+        description: 'Lá xanh mướt dầy bóng mọc hướng lên đón vượng khí. Dễ chăm sóc, sống tốt trong phòng máy lạnh thiếu sáng.',
+        image: '/images/plant-kim-tien.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1632490899896-1358294a5692?auto=format&fit=crop&w=800&q=80',
+        alt: 'Cây Kim Tiền Zamioculcas',
+        categories: ['office', 'fengshui', 'desk'],
+        waterShort: '1 lần/tuần',
+        lightShort: 'Bóng râm/Vừa',
+        placementShort: 'Bàn làm việc',
+        originalPrice: '350.000đ',
+        price: '285.000đ',
+        priceNumeric: 285000,
+        model3d: DEFAULT_PLANT_MODEL,
+        // Trường chăm sóc thực tế cho tính năng So sánh
+        waterNormalDays: 7,
+        waterAcDays: 10,
+        lightLevel: 1,
+        lightDesc: 'Sống khỏe chỗ ít nắng, chỉ có đèn văn phòng',
+        growthRate: 'Chậm (1–2 nhánh mới/2 tháng)',
+        petSafe: false,
+        petNote: 'Độc nhẹ nếu thú cưng nhai lá',
+        fengShui: 'Kim, Thủy, Hỏa',
+        comboNote: '285.000đ (gồm cây + chậu gốm nung + đất trộn sẵn + đĩa lót)'
+      },
+      {
+        id: 'luoi-ho',
+        name: 'Cây Lưỡi Hổ Thái Viền Vàng',
+        shortName: 'Lưỡi Hổ',
+        scientificName: 'Sansevieria Trifasciata',
+        badge: 'Top 1 Lọc Không Khí',
+        rating: '5.0',
+        reviewCount: 215,
+        height: 'Cao: 30-40cm',
+        description: 'Nhả oxy tinh khiết vào ban đêm, hấp thụ độc tố Formaldehyde và bức xạ điện từ máy tính cực kỳ hiệu quả.',
+        image: '/images/plant-luoi-ho.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1593482892290-f54927ae1bf6?auto=format&fit=crop&w=800&q=80',
+        alt: 'Cây Lưỡi Hổ Sansevieria',
+        categories: ['office', 'air', 'desk'],
+        waterShort: '10 ngày/lần',
+        lightShort: 'Mọi cấp độ sáng',
+        placementShort: 'Bàn máy tính',
+        originalPrice: '260.000đ',
+        price: '195.000đ',
+        priceNumeric: 195000,
+        model3d: DEFAULT_PLANT_MODEL,
+        waterNormalDays: 10,
+        waterAcDays: 14,
+        lightLevel: 1,
+        lightDesc: 'Rất bền, chịu được góc tối hoặc gần cửa sổ',
+        growthRate: 'Chậm (ổn định, ít phải cắt tỉa)',
+        petSafe: false,
+        petNote: 'Độc nhẹ với chó/mèo nếu ăn phải',
+        fengShui: 'Kim, Thổ',
+        comboNote: '195.000đ (gồm cây + chậu gốm nung + đất thoát nước tốt + đĩa lót)'
+      },
+      {
+        id: 'bang-singapore',
+        name: 'Cây Bàng Singapore Mini',
+        shortName: 'Bàng Singapore',
+        scientificName: 'Ficus Lyrata',
+        badge: 'Sang Trọng Nội Thất',
+        rating: '4.8',
+        reviewCount: 89,
+        height: 'Cao: 55-70cm',
+        description: 'Lá to bản xanh bóng dáng vĩ cầm kiêu hãnh. Tượng trưng cho sự chính trực, phát triển vững vàng và tài lộc.',
+        image: '/images/plant-bang-singapore.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=800&q=80',
+        alt: 'Cây Bàng Singapore Ficus Lyrata',
+        categories: ['office', 'air'],
+        waterShort: '2 lần/tuần',
+        lightShort: 'Sáng tán xạ',
+        placementShort: 'Góc phòng/Kệ sách',
+        originalPrice: '420.000đ',
+        price: '340.000đ',
+        priceNumeric: 340000,
+        model3d: DEFAULT_PLANT_MODEL,
+        waterNormalDays: 3,
+        waterAcDays: 5,
+        lightLevel: 3,
+        lightDesc: 'Cần đặt gần cửa sổ có nắng nhẹ mỗi ngày',
+        growthRate: 'Trung bình (1–2 lá to/tháng)',
+        petSafe: false,
+        petNote: 'Nhựa cây dễ gây kích ứng khi gặm',
+        fengShui: 'Mộc, Hỏa',
+        comboNote: '340.000đ (gồm cây + chậu gốm mộc lớn + đất giàu mùn + đĩa lót)'
+      },
+      {
+        id: 'trau-ba-de-vuong',
+        name: 'Trầu Bà Đế Vương Đỏ',
+        shortName: 'Trầu Bà Đế Vương',
+        scientificName: 'Philodendron Imperial',
+        badge: 'Quyền Lực & Vận May',
+        rating: '4.9',
+        reviewCount: 104,
+        height: 'Cao: 25-35cm',
+        description: 'Sắc lá đỏ tía sang trọng thể hiện uy quyền lãnh đạo, trừ tà khí và khơi thông con đường thăng tiến sự nghiệp.',
+        image: 'https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: '',
+        alt: 'Cây Trầu Bà Đế Vương Đỏ',
+        categories: ['fengshui', 'office', 'desk'],
+        waterShort: '1-2 lần/tuần',
+        lightShort: 'Bóng râm/Đèn điện',
+        placementShort: 'Bàn sếp/Quầy lễ tân',
+        originalPrice: '320.000đ',
+        price: '250.000đ',
+        priceNumeric: 250000,
+        model3d: DEFAULT_PLANT_MODEL,
+        waterNormalDays: 4,
+        waterAcDays: 6,
+        lightLevel: 2,
+        lightDesc: 'Hợp nơi sáng vừa, tránh nắng trưa trực tiếp',
+        growthRate: 'Trung bình (ra lá mới đều quanh năm)',
+        petSafe: false,
+        petNote: 'Cần đặt cao tránh chó/mèo cắn lá',
+        fengShui: 'Hỏa, Thổ',
+        comboNote: '250.000đ (gồm cây + chậu gốm nung + giá thể tơi xốp + đĩa lót)'
+      },
+      {
+        id: 'kim-ngan',
+        name: 'Cây Kim Ngân Thân Bính',
+        shortName: 'Kim Ngân',
+        scientificName: 'Pachira Aquatica',
+        badge: 'Chiêu Tài Hút Lộc',
+        rating: '5.0',
+        reviewCount: 176,
+        height: 'Cao: 30-40cm',
+        description: '5 thùy lá đại diện cho ngũ hành Kim - Mộc - Thủy - Hỏa - Thổ hài hòa, giữ gìn tài sản và mang lại bình an gia đạo.',
+        image: 'https://images.unsplash.com/photo-1598880940371-c756e015fea1?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: '',
+        alt: 'Cây Kim Ngân 3 Thân Xoắn',
+        categories: ['fengshui', 'desk', 'office'],
+        waterShort: '1 lần/tuần',
+        lightShort: 'Ánh sáng dịu',
+        placementShort: 'Bàn thu ngân/Làm việc',
+        originalPrice: '290.000đ',
+        price: '220.000đ',
+        priceNumeric: 220000,
+        model3d: DEFAULT_PLANT_MODEL,
+        waterNormalDays: 7,
+        waterAcDays: 10,
+        lightLevel: 2,
+        lightDesc: 'Sống tốt dưới ánh đèn phòng hoặc nắng dịu',
+        growthRate: 'Nhanh vừa (đâm chồi xanh đều đặn)',
+        petSafe: true,
+        petNote: 'An toàn cho chó và mèo trong nhà',
+        fengShui: 'Tất cả các mệnh',
+        comboNote: '220.000đ (gồm cây + chậu gốm nung + đất trộn sẵn + đĩa lót)'
+      },
+      {
+        id: 'lan-y',
+        name: 'Cây Lan Ý (Huệ Hòa Bình)',
+        shortName: 'Lan Ý',
+        scientificName: 'Spathiphyllum Wallisii',
+        badge: 'Hút Bức Xạ & Tỏa Hoa',
+        rating: '4.9',
+        reviewCount: 142,
+        height: 'Cao: 35-45cm',
+        description: 'Hoa buồm trắng thanh tao, lọc sóng từ tính phát ra từ wifi và điện thoại. Biểu tượng của sự thanh khiết và hòa khí gia đình.',
+        image: 'https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: '',
+        alt: 'Cây Lan Ý Peace Lily',
+        categories: ['air', 'desk', 'office'],
+        waterShort: '2 lần/tuần',
+        lightShort: 'Chịu râm cực tốt',
+        placementShort: 'Cạnh máy tính/Bàn trà',
+        originalPrice: '280.000đ',
+        price: '210.000đ',
+        priceNumeric: 210000,
+        model3d: DEFAULT_PLANT_MODEL,
+        waterNormalDays: 3,
+        waterAcDays: 5,
+        lightLevel: 1,
+        lightDesc: 'Ưa râm mát, đặt góc phòng ít nắng vẫn tươi',
+        growthRate: 'Nhanh (dễ ra hoa trắng quanh năm)',
+        petSafe: false,
+        petNote: 'Độc nhẹ nếu thú cưng gặm lá/hoa',
+        fengShui: 'Kim, Thủy',
+        comboNote: '210.000đ (gồm cây + chậu gốm nung + đất giữ ẩm + đĩa lót)'
+      }
+    ];
+
+    const MAX_COMPARE = 3;
+    let selectedCompareIds = [];
+    let currentFilterCategory = 'all';
+    let compareToastTimer = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showCompareToast(message) {
+      const toast = document.getElementById('compareToast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add('is-visible');
+      clearTimeout(compareToastTimer);
+      compareToastTimer = setTimeout(() => {
+        toast.classList.remove('is-visible');
+      }, 2600);
+    }
+
+    function renderPlantCards() {
+      const grid = document.getElementById('plantGrid');
+      if (!grid) return;
+
+      grid.innerHTML = PLANTS_DATA.map((plant) => {
+        const isChecked = selectedCompareIds.includes(plant.id);
+        const onErrorAttr = plant.fallbackImage
+          ? `onerror="this.onerror=null;this.src='${escapeHtml(plant.fallbackImage)}'"`
+          : '';
+        const shouldShow = currentFilterCategory === 'all' || plant.categories.includes(currentFilterCategory);
+
+        return `
+        <div
+          class="plant-card glass-card overflow-hidden flex flex-col justify-between ${isChecked ? 'is-compare-selected' : ''}"
+          data-cat="${plant.categories.join(' ')}"
+          data-plant-id="${plant.id}"
+          style="display: ${shouldShow ? 'flex' : 'none'};"
+        >
+          <div class="relative aspect-[4/3] overflow-hidden p-3">
+            <img
+              src="${escapeHtml(plant.image)}"
+              ${onErrorAttr}
+              alt="${escapeHtml(plant.alt)}"
+              class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-[#186049]/80 backdrop-blur-md border border-white/20 text-white text-xs font-semibold">
+              ${escapeHtml(plant.badge)}
+            </div>
+            <label class="compare-toggle absolute top-5 right-5 ${isChecked ? 'is-selected' : ''}" title="Chọn tối đa 3 cây để so sánh">
+              <input
+                type="checkbox"
+                ${isChecked ? 'checked' : ''}
+                onchange="toggleComparePlant('${plant.id}', this)"
+                aria-label="So sánh ${escapeHtml(plant.name)}"
+              />
+              <span>So sánh</span>
+            </label>
+            <div class="absolute bottom-5 right-5 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md text-amber-300 text-xs font-bold flex items-center gap-1 border border-white/10">
+              ★ ${escapeHtml(plant.rating)} (${plant.reviewCount})
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 space-y-4">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs uppercase text-[#4ADE80] font-mono tracking-wider">${escapeHtml(plant.scientificName)}</span>
+                <span class="text-xs text-white/70">${escapeHtml(plant.height)}</span>
+              </div>
+              <h3 class="text-xl font-bold font-serif text-white mt-1">${escapeHtml(plant.name)}</h3>
+              <p class="text-xs sm:text-sm text-white/75 mt-1 line-clamp-2">${escapeHtml(plant.description)}</p>
+            </div>
+
+            <!-- Specs Grid -->
+            <div class="grid grid-cols-2 gap-2 text-[11px] text-white/80 py-2 border-y border-white/15">
+              <div>Tưới nước: <strong class="text-white">${escapeHtml(plant.waterShort)}</strong></div>
+              <div>Ánh sáng: <strong class="text-white">${escapeHtml(plant.lightShort)}</strong></div>
+              <div>Hợp mệnh: <strong class="text-[#4ADE80]">${escapeHtml(plant.fengShui)}</strong></div>
+              <div>Vị trí: <strong class="text-white">${escapeHtml(plant.placementShort)}</strong></div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <div>
+                <span class="text-xs text-white/60 line-through">${escapeHtml(plant.originalPrice)}</span>
+                <div class="text-xl sm:text-2xl font-bold text-[#D98327] font-mono">${escapeHtml(plant.price)}</div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="previewIn3D('${escapeHtml(plant.shortName)}')" title="Xem mô hình 3D" class="p-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors">
+                  <span class="text-xs font-bold">360°</span>
+                </button>
+                <button onclick="selectPlantToOrder('${escapeHtml(plant.name)}', '${escapeHtml(plant.price)}')" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D98327] to-[#e6933b] hover:from-[#b86d1f] text-white font-bold text-xs sm:text-sm shadow-md active:scale-95 transition-all">
+                  Chọn Cây
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function syncCompareCardStates() {
+      document.querySelectorAll('.plant-card[data-plant-id]').forEach((card) => {
+        const id = card.getAttribute('data-plant-id');
+        const isSelected = selectedCompareIds.includes(id);
+        card.classList.toggle('is-compare-selected', isSelected);
+        const toggle = card.querySelector('.compare-toggle');
+        const checkbox = card.querySelector('.compare-toggle input[type="checkbox"]');
+        if (toggle) toggle.classList.toggle('is-selected', isSelected);
+        if (checkbox) checkbox.checked = isSelected;
+      });
+    }
+
+    function updateCompareBar() {
+      const bar = document.getElementById('compareBar');
+      const countEl = document.getElementById('compareBarCount');
+      const chipsEl = document.getElementById('compareBarChips');
+      const openBtn = document.getElementById('openCompareModalBtn');
+      if (!bar || !countEl || !chipsEl) return;
+
+      const count = selectedCompareIds.length;
+      if (count === 0) {
+        bar.classList.remove('is-visible');
+        document.body.classList.remove('compare-bar-open');
+        chipsEl.innerHTML = '';
+        return;
+      }
+
+      bar.classList.add('is-visible');
+      document.body.classList.add('compare-bar-open');
+      countEl.textContent = `So sánh (${count}/${MAX_COMPARE})`;
+
+      chipsEl.innerHTML = selectedCompareIds.map((id) => {
+        const plant = PLANTS_DATA.find((p) => p.id === id);
+        if (!plant) return '';
+        return `
+          <span class="compare-chip inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1 rounded-full text-[11px] font-semibold">
+            <span class="whitespace-nowrap">${escapeHtml(plant.shortName)}</span>
+            <button
+              type="button"
+              onclick="removeComparePlant('${plant.id}')"
+              aria-label="Bỏ ${escapeHtml(plant.shortName)}"
+              class="w-4 h-4 rounded-full inline-flex items-center justify-center hover:bg-black/15 cursor-pointer"
+            >×</button>
+          </span>`;
+      }).join('');
+
+      if (openBtn) {
+        openBtn.textContent = count >= 2 ? `So sánh ngay (${count})` : 'Chọn thêm 1 cây';
+      }
+    }
+
+    function toggleComparePlant(plantId, checkboxEl) {
+      const index = selectedCompareIds.indexOf(plantId);
+      if (index > -1) {
+        selectedCompareIds.splice(index, 1);
+      } else {
+        if (selectedCompareIds.length >= MAX_COMPARE) {
+          if (checkboxEl) checkboxEl.checked = false;
+          showCompareToast('Tối đa so sánh 3 cây. Vui lòng bỏ bớt 1 cây trước khi chọn thêm.');
+          return;
+        }
+        selectedCompareIds.push(plantId);
+      }
+      syncCompareCardStates();
+      updateCompareBar();
+    }
+
+    function removeComparePlant(plantId) {
+      selectedCompareIds = selectedCompareIds.filter((id) => id !== plantId);
+      syncCompareCardStates();
+      updateCompareBar();
+      const modal = document.getElementById('compareModal');
+      if (modal && !modal.classList.contains('hidden')) {
+        if (selectedCompareIds.length < 2) {
+          closeCompareModal();
+          if (selectedCompareIds.length === 1) {
+            showCompareToast('Cần ít nhất 2 cây để tiếp tục so sánh.');
+          }
+        } else {
+          renderCompareTable();
+        }
+      }
+    }
+
+    function clearCompareSelection() {
+      selectedCompareIds = [];
+      syncCompareCardStates();
+      updateCompareBar();
+      closeCompareModal();
+    }
+
+    function renderLightLevelIndicator(level) {
+      const labels = {
+        1: 'Mức 1/3 · Rất chịu râm',
+        2: 'Mức 2/3 · Sáng vừa',
+        3: 'Mức 3/3 · Cần sáng dịu'
+      };
+      const dots = [1, 2, 3].map((step) => {
+        const active = step <= level;
+        return `<span style="display:inline-block;width:9px;height:9px;border-radius:9999px;background:${active ? '#4A943E' : 'var(--border-card)'};"></span>`;
+      }).join('');
+      return `
+        <div style="display:flex;align-items:center;gap:5px;margin-bottom:4px;">
+          ${dots}
+          <span style="font-size:11px;font-weight:700;color:var(--text-main);margin-left:3px;">${labels[level] || ''}</span>
+        </div>`;
+    }
+
+    function renderCompareTable() {
+      const container = document.getElementById('compareTableContainer');
+      if (!container) return;
+
+      const plants = selectedCompareIds
+        .map((id) => PLANTS_DATA.find((p) => p.id === id))
+        .filter(Boolean);
+
+      if (plants.length < 2) {
+        container.innerHTML = '';
+        return;
+      }
+
+      // Tìm cây ít cần tưới nhất (chu kỳ tưới ở phòng máy lạnh dài nhất)
+      const maxAcWaterDays = Math.max(...plants.map((p) => p.waterAcDays));
+      // Điểm dễ chăm = chu kỳ tưới máy lạnh + bonus chịu thiếu sáng ((4 - lightLevel) * 4)
+      const easyScores = plants.map((p) => p.waterAcDays + (4 - p.lightLevel) * 4);
+      const maxEasyScore = Math.max(...easyScores);
+
+      const plantMeta = plants.map((p, idx) => {
+        const isLeastWater = p.waterAcDays === maxAcWaterDays;
+        const isEasiest = easyScores[idx] === maxEasyScore;
+        return {
+          plant: p,
+          isLeastWater,
+          isEasiest,
+          highlight: isLeastWater || isEasiest
+        };
+      });
+
+      const headerCells = plantMeta.map(({ plant, isLeastWater, isEasiest, highlight }) => {
+        const badges = [];
+        if (isEasiest) badges.push('<span class="compare-best-badge">Dễ chăm nhất</span>');
+        if (isLeastWater) badges.push('<span class="compare-best-badge">Ít cần tưới nhất</span>');
+        const onErrorAttr = plant.fallbackImage
+          ? `onerror="this.onerror=null;this.src='${escapeHtml(plant.fallbackImage)}'"`
+          : '';
+        return `
+          <th class="compare-col-plant ${highlight ? 'is-best-plant' : ''}">
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                <img
+                  src="${escapeHtml(plant.image)}"
+                  ${onErrorAttr}
+                  alt="${escapeHtml(plant.alt)}"
+                  style="width:56px;height:56px;border-radius:12px;object-fit:cover;flex-shrink:0;border:1px solid var(--border-card);"
+                />
+                <button
+                  type="button"
+                  onclick="removeComparePlant('${plant.id}')"
+                  style="font-size:11px;color:var(--text-muted);background:var(--bg-surface-alt);border:1px solid var(--border-card);border-radius:8px;padding:3px 8px;cursor:pointer;"
+                >Bỏ</button>
+              </div>
+              <div>
+                <div style="font-size:14px;font-weight:700;color:var(--text-main);line-height:1.3;">${escapeHtml(plant.name)}</div>
+                <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">Hợp mệnh: ${escapeHtml(plant.fengShui)}</div>
+              </div>
+              ${badges.length ? `<div style="display:flex;flex-wrap:wrap;gap:4px;">${badges.join('')}</div>` : ''}
+              <button
+                type="button"
+                onclick="selectFromCompare('${escapeHtml(plant.name)}', '${escapeHtml(plant.price)}')"
+                style="padding:7px 10px;border-radius:10px;background:#D98327;color:#FFFFFF;font-size:12px;font-weight:700;border:none;cursor:pointer;text-align:center;"
+              >Đặt cây này</button>
+            </div>
+          </th>`;
+      }).join('');
+
+      const rows = [
+        {
+          label: 'Tần suất tưới/lần',
+          renderCell: ({ plant, isLeastWater }) => `
+            <div style="font-size:13px;line-height:1.5;">
+              <div><strong>${plant.waterNormalDays} ngày/lần</strong> <span style="color:var(--text-muted);font-size:11px;">(phòng thường)</span></div>
+              <div><strong>${plant.waterAcDays} ngày/lần</strong> <span style="color:var(--text-muted);font-size:11px;">(phòng máy lạnh)</span></div>
+              ${isLeastWater ? '<div style="margin-top:4px;"><span class="compare-best-badge">Ít cần tưới nhất</span></div>' : ''}
+            </div>`
+        },
+        {
+          label: 'Mức chịu thiếu sáng',
+          renderCell: ({ plant }) => `
+            <div style="font-size:12.5px;line-height:1.45;">
+              ${renderLightLevelIndicator(plant.lightLevel)}
+              <div style="color:var(--text-muted);">${escapeHtml(plant.lightDesc)}</div>
+            </div>`
+        },
+        {
+          label: 'Tốc độ lớn',
+          renderCell: ({ plant }) => `
+            <div style="font-size:13px;line-height:1.45;color:var(--text-main);">
+              ${escapeHtml(plant.growthRate)}
+            </div>`
+        },
+        {
+          label: 'An toàn thú cưng',
+          renderCell: ({ plant }) => `
+            <div style="font-size:12.5px;line-height:1.45;">
+              <div style="font-weight:700;color:${plant.petSafe ? '#4A943E' : '#D98327'};">
+                ${plant.petSafe ? '✓ An toàn (thân thiện)' : '⚠ Không an toàn nếu nhai'}
+              </div>
+              <div style="color:var(--text-muted);margin-top:2px;">${escapeHtml(plant.petNote)}</div>
+            </div>`
+        },
+        {
+          label: 'Giá combo trọn gói',
+          renderCell: ({ plant }) => `
+            <div style="font-size:12.5px;line-height:1.45;">
+              <div style="font-size:15px;font-weight:800;color:#D98327;font-family:'JetBrains Mono',monospace;">
+                ${escapeHtml(plant.price)}
+              </div>
+              <div style="color:var(--text-muted);margin-top:2px;">
+                ${escapeHtml(plant.comboNote.replace(plant.price + ' ', ''))}
+              </div>
+            </div>`
+        }
+      ];
+
+      const bodyRows = rows.map((row) => `
+        <tr>
+          <td class="compare-col-label">${escapeHtml(row.label)}</td>
+          ${plantMeta.map((meta) => `
+            <td class="compare-col-plant ${meta.highlight ? 'is-best-plant' : ''}">
+              ${row.renderCell(meta)}
+            </td>
+          `).join('')}
+        </tr>
+      `).join('');
+
+      container.innerHTML = `
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="compare-col-label" style="vertical-align:middle;">Tiêu chí đối chiếu</th>
+              ${headerCells}
+            </tr>
+          </thead>
+          <tbody>
+            ${bodyRows}
+          </tbody>
+        </table>`;
+    }
+
+    function openCompareModal() {
+      if (selectedCompareIds.length < 2) {
+        showCompareToast('Vui lòng chọn ít nhất 2 cây (tối đa 3 cây) để so sánh.');
+        return;
+      }
+      renderCompareTable();
+      const modal = document.getElementById('compareModal');
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeCompareModal() {
+      const modal = document.getElementById('compareModal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        const drawerOpen = mobileDrawer && !mobileDrawer.classList.contains('-translate-x-full');
+        if (!drawerOpen) document.body.style.overflow = '';
+      }
+    }
+
+    function selectFromCompare(plantName, plantPrice) {
+      closeCompareModal();
+      selectPlantToOrder(plantName, plantPrice);
+    }
+
     // --- 1. DARK MODE / LIGHT MODE TOGGLE ---
     const themeToggleBtn = document.getElementById('themeToggleBtn');
     const moonIcon = document.getElementById('moonIcon');
@@ -1657,6 +2236,7 @@
 
     // --- 3. FILTER DANH MỤC CÂY CẢNH ---
     function filterPlants(category) {
+      currentFilterCategory = category;
       const cards = document.querySelectorAll('.plant-card');
       const buttons = document.querySelectorAll('.category-btn');
 
@@ -1786,11 +2366,20 @@
     window.addEventListener('click', (e) => {
       const modal = document.getElementById('successModal');
       if (e.target === modal) closeSuccessModal();
+      const compareModal = document.getElementById('compareModal');
+      if (e.target === compareModal) closeCompareModal();
     });
 
     window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeSuccessModal();
+      if (e.key === 'Escape') {
+        closeSuccessModal();
+        closeCompareModal();
+      }
     });
+
+    // Khởi tạo danh sách cây từ PLANTS_DATA
+    renderPlantCards();
+    updateCompareBar();
   </script>
 
 </body>
